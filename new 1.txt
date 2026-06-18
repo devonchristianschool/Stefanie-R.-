@@ -1,0 +1,13 @@
+<!DOCTYPE HTML>
+<html>
+
+<head>
+<title>All About BC</title>
+</head>
+
+<body> 
+<h1>BC Snowboarding</title>
+<p>BC has a lot of places perfect for snowboarding. If you every want to go somewhere to go snowboarding go in BC. It fun and you will get your exercise.</p>
+<p>
+</body>
+</html>
